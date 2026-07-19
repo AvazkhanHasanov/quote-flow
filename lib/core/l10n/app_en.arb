@@ -1,0 +1,46 @@
+{
+  "motiv": "Guys, we will win!",
+  "motivAuthor": "Azim Pulat",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "aboutApp": "About app",
+  "day": "Day",
+  "night": "Night",
+  "version": "Version",
+  "appDescription": "Daily inspiration and quotes application. Built with Clean Architecture + BLoC.",
+  "dailyQuote": "Daily quote",
+  "allQuotes": "All quotes",
+  "home": "Home",
+  "favorites": "Favorites",
+  "favoritesCount": "{count, plural, =1{{count} quote} other{{count} quotes}}",
+  "@favoritesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noFavorites": "No favorites",
+  "saveQuotesToSeeThem": "Save your favorite quotes to see them here",
+  "viewQuotes": "View quotes",
+  "quoteNotFound": "Quote not found",
+  "backToHome": "Back to home",
+  "copied": "Copied",
+  "saved": "Saved",
+  "removed": "Removed",
+  "save": "Save",
+  "share": "Share",
+  "errorOccurred": "An error occurred",
+  "retry": "Retry",
+  "wisdom": "Wisdom · Donolik · Мудрость",
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get started",
+  "dailyInspiration": "Daily inspiration",
+  "dailyInspirationDesc": "Start your day with new wise words every day.",
+  "saveFavorites": "Save favorites",
+  "saveFavoritesDesc": "Save the quotes you like and read them again anytime.",
+  "threeLanguages": "In 3 languages",
+  "threeLanguagesDesc": "Works in Uzbek, Russian, and English."
+}

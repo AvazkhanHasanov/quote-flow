@@ -1,0 +1,46 @@
+{
+  "motiv": "Ребята, мы победим!",
+  "motivAuthor": "Азим Пулат",
+  "settings": "Настройки",
+  "language": "Язык",
+  "theme": "Тема",
+  "aboutApp": "О приложении",
+  "day": "Дневная",
+  "night": "Ночная",
+  "version": "Версия",
+  "appDescription": "Приложение для ежедневного вдохновения и мудрых слов. Построено на Clean Architecture + BLoC.",
+  "dailyQuote": "Цитата дня",
+  "allQuotes": "Все цитаты",
+  "home": "Главная",
+  "favorites": "Избранное",
+  "favoritesCount": "{count, plural, one{{count} цитата} few{{count} цитаты} many{{count} цитат} other{{count} цитаты}}",
+  "@favoritesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noFavorites": "Нет избранных",
+  "saveQuotesToSeeThem": "Сохраняйте понравившиеся цитаты, чтобы увидеть их здесь",
+  "viewQuotes": "Просмотреть цитаты",
+  "quoteNotFound": "Цитата не найдена",
+  "backToHome": "На главную",
+  "copied": "Скопировано",
+  "saved": "Сохранено",
+  "removed": "Удалено",
+  "save": "Сохранить",
+  "share": "Поделиться",
+  "errorOccurred": "Произошла ошибка",
+  "retry": "Повторить",
+  "wisdom": "Wisdom · Donolik · Мудрость",
+  "skip": "Пропустить",
+  "next": "Далее",
+  "getStarted": "Начать",
+  "dailyInspiration": "Ежедневное вдохновение",
+  "dailyInspirationDesc": "Начинайте свой день каждый раз с новых мудрых слов.",
+  "saveFavorites": "Сохраняйте в избранное",
+  "saveFavoritesDesc": "Сохраняйте понравившиеся цитаты и перечитывайте их в любое время.",
+  "threeLanguages": "На 3 языках",
+  "threeLanguagesDesc": "Работает на узбекском, русском и английском языках."
+}

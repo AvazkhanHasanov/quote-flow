@@ -1,0 +1,46 @@
+{
+  "motiv": "Bollar, biz yutamiz!",
+  "motivAuthor": "Azim Pulat",
+  "settings": "Sozlamalar",
+  "language": "TIL",
+  "theme": "MAVZU",
+  "aboutApp": "ILOVA HAQIDA",
+  "day": "Kunduz",
+  "night": "Tungi",
+  "version": "Versiya",
+  "appDescription": "Kunlik ilhom va hikmatli so'zlar ilovasi. Clean Architecture + BLoC bilan qurilgan.",
+  "dailyQuote": "KUNLIK SITAT",
+  "allQuotes": "BARCHA SITATLAR",
+  "home": "Bosh sahifa",
+  "favorites": "Sevimlilar",
+  "favoritesCount": "{count} ta sitat",
+  "@favoritesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noFavorites": "Sevimlilar yo'q",
+  "saveQuotesToSeeThem": "Yoqqan sitatlarni saqlang va bu yerda ko'ring",
+  "viewQuotes": "Sitatlarni ko'rish",
+  "quoteNotFound": "Sitat topilmadi",
+  "backToHome": "Bosh sahifaga qaytish",
+  "copied": "Nusxa olindi",
+  "saved": "Saqlandi",
+  "removed": "Olib tashlandi",
+  "save": "Saqlash",
+  "share": "Ulashish",
+  "errorOccurred": "Xatolik yuz berdi",
+  "retry": "Qayta urinish",
+  "wisdom": "Wisdom · Donolik · Мудрость",
+  "skip": "O'tkazib yuborish",
+  "next": "Keyingisi",
+  "getStarted": "Boshlash",
+  "dailyInspiration": "Kunlik ilhom",
+  "dailyInspirationDesc": "Har kuni yangi hikmatli so'zlar bilan kuningizni boshlang.",
+  "saveFavorites": "Sevimlilarni saqlang",
+  "saveFavoritesDesc": "Yoqqan sitatlarni saqlang va istalgan vaqt qaytib o'qing.",
+  "threeLanguages": "3 tilda",
+  "threeLanguagesDesc": "O'zbek, Rus va Ingliz tillarida ishlaydi."
+}
