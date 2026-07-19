@@ -52,7 +52,7 @@ class MyApp extends StatelessWidget {
     final isOnline = context.watch<ConnectivityCubit>().state;
 
     return MaterialApp.router(
-      title: 'name',
+      title: 'QuoteFlow',
       debugShowCheckedModeBanner: false,
 
       // L10n
